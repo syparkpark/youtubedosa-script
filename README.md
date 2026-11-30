@@ -4,30 +4,34 @@ Publisher: 체인저스 캠퍼스
 
 ## Overview
 
-This skills-only plugin helps video creators turn a foreign vlogger's source
-transcript into a Korean commentary script. It translates spoken dialogue,
-adds explanations between scenes, and provides a separate narration-only text
-for recording. The writing workflow targets viewers in their fifties and
-sixties and aims for approximately ten minutes of finished video, while actual
-runtime depends on the clips and speaking speed. Users must provide the source
-transcript; the plugin does not retrieve or download YouTube videos.
+This skills-only plugin helps video creators write Korean narration scripts for
+foreign-reaction Hallyu videos. It supports two content types: Korean culture
+and society (type A) and K-food (type B). The user supplies the topic, the
+reference video URLs, and the dialogue with timestamps. The plugin then writes
+a full script that separates on-screen subtitles (【자막】) from the narrator's
+lines (【내레이션】), suggests a main title with three alternatives, and adds a
+narration-only section ready for voice recording. The writing targets viewers
+in their fifties and sixties and aims for about 4,500 to 5,500 Korean
+characters excluding spaces (roughly ten minutes); actual runtime depends on
+the clips and speaking speed. The plugin does not retrieve or download videos.
 
-Install and enable the plugin in a supported Claude experience, then paste a
-transcript and ask for a Korean commentary script. For example:
+Install and enable the plugin in a supported Claude experience, then provide
+your materials and ask for a script. For example:
 
-> youtubedosa-script 스킬로 대본 적어줘. 다음은 영상 원문이야: [원문 붙여넣기]
+> youtubedosa-script 스킬로 대본 적어줘. 주제 유형: B(K-푸드), 주제: 깻잎, 참고 영상: [URL과 대사·타임스탬프 붙여넣기]
 
-The result includes translated dialogue, scene commentary, and narration-only
-recording text. Source timestamps are preserved when supplied. Missing times
-are identified rather than invented. Current facts are checked only if the
-host provides search, and unavailable search is disclosed.
+Subtitles use only the dialogue and timestamps the user supplies. Comments,
+statistics, and real-person stories are used only when supplied by the user or
+confirmed through host-provided search; otherwise the script leaves an editor
+note instead of inventing them.
 
 ## 한국어 안내
 
-외국인 브이로그 원문을 한국어로 번역하고 장면 사이에 해설을 더합니다.
-완성 대본과 녹음용 해설 전문을 함께 제공합니다. 원문을 붙여넣고
+해외반응 한류콘텐츠(문화·사회 편 / K-푸드 편) 내레이션 대본을 작성합니다.
+주제 유형, 주제, 참고 영상 URL과 대사·타임스탬프를 붙여 넣고
 “youtubedosa-script 스킬로 대본 적어줘”라고 요청하세요.
-약 10분·공백 제외 약 5,000자를 목표로 하며 실제 영상 길이는 달라질 수 있습니다.
+【자막】과 【내레이션】을 구분한 원고, 대안 제목 3개, 녹음용 내레이션 전용 대본을 함께 제공합니다.
+공백 제외 약 4,500~5,500자(10분 안팎)를 목표로 하며 실제 영상 길이는 달라질 수 있습니다.
 
 ## Data and connections
 
@@ -48,10 +52,3 @@ the instructions or plugin package require prior written permission. Sharing a
 link to the authorized listing is permitted. The public source can be inspected;
 this package does not restrict installation to students or technically prevent
 copying.
-
-## Review before publication
-
-Check names, license authority, contact details in the submission portal, and
-any platform findings before publication. The package has not been reviewed or
-approved by Anthropic. Availability on specific Claude plans has not been
-verified by account-level testing.
