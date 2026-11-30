@@ -1,8 +1,8 @@
 {
   "name": "youtubedosa-script",
   "displayName": "youtubedosa script",
-  "version": "1.0.0",
-  "description": "Translate foreign vlog transcripts into Korean commentary scripts and narration for recording.",
+  "version": "1.1.0",
+  "description": "Write Korean narration scripts for foreign-reaction Hallyu videos (Korean culture and society, or K-food), with subtitle and narration parts separated and a narration-only recording script.",
   "author": {
     "name": "체인저스 캠퍼스"
   },
